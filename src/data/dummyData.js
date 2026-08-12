@@ -1,5 +1,11 @@
-// Central dummy-data source for Eventra prototype.
-// All pages should read from here so data stays consistent across routes.
+import localTrainImg from "../assets/local-train.jpg";
+import techSummitImg from "../assets/tech-summit.jpg";
+import comedyNightImg from "../assets/comedy-night.webp";
+import artAfterDarkImg from "../assets/art-after-dark.jpg";
+import foodFestImg from "../assets/food-fest.jpg";
+import cricketMatchImg from "../assets/cricket-match.webp";
+import designWorkshopImg from "../assets/design-workshop.webp";
+import jazzEveningImg from "../assets/jazz-evening.jpg";
 
 export const CATEGORIES = [
   { id: "music", label: "Music", icon: "Music2" },
@@ -27,9 +33,6 @@ export const CURRENT_USER = {
   color: "#33242D",
 };
 
-const img = (seed, w = 800, h = 600) =>
-  `https://picsum.photos/seed/${seed}/${w}/${h}`;
-
 export const EVENTS = [
   {
     id: "evt-local-train",
@@ -42,7 +45,7 @@ export const EVENTS = [
     city: "New Delhi",
     price: 1200,
     rating: 4.8,
-    image: img("local-train", 1000, 700),
+    image: localTrainImg,
     friendsInterested: ["u-priya", "u-arjun", "u-mehak"],
     description:
       "The Local Train brings their signature blend of indie rock and soulful lyricism to Delhi for one night only. Expect a three-hour set spanning their entire discography, with a live band, layered visuals, and the kind of crowd energy this city is known for.",
@@ -68,7 +71,7 @@ export const EVENTS = [
     city: "Aerocity",
     price: 799,
     rating: 4.6,
-    image: img("tech-summit", 1000, 700),
+    image: techSummitImg,
     friendsInterested: ["u-aditi", "u-arjun"],
     description:
       "A day of talks and workshops from builders across AI, product, and infrastructure. Delhi Tech Summit brings together founders, engineers, and designers for hands-on sessions, panel discussions, and a startup showcase floor.",
@@ -94,7 +97,7 @@ export const EVENTS = [
     city: "Gurgaon",
     price: 699,
     rating: 4.7,
-    image: img("comedy-night", 1000, 700),
+    image: comedyNightImg,
     friendsInterested: ["u-radhika", "u-priya", "u-ananya", "u-mehak"],
     description:
       "Five of Delhi NCR's sharpest comedians share the stage for a night of new material and crowd work. Intimate venue, no phones on stage, and a bar that stays open through the show.",
@@ -120,7 +123,7 @@ export const EVENTS = [
     city: "Hauz Khas",
     price: 499,
     rating: 4.5,
-    image: img("art-after-dark", 1000, 700),
+    image: artAfterDarkImg,
     friendsInterested: ["u-aditi"],
     description:
       "Six galleries across Hauz Khas Village open their doors after hours for a self-paced walking exhibition. Live sketch artists, an outdoor installation, and small-batch wine pairings along the route.",
@@ -143,7 +146,7 @@ export const EVENTS = [
     city: "Noida",
     price: 599,
     rating: 4.4,
-    image: img("food-fest", 1000, 700),
+    image: foodFestImg,
     friendsInterested: ["u-mehak", "u-radhika"],
     description:
       "Forty independent food brands, one afternoon. From Old Delhi-style street food reinvented to fusion desserts, this is a tasting trail for people who plan their weekends around food.",
@@ -166,7 +169,7 @@ export const EVENTS = [
     city: "New Delhi",
     price: 1500,
     rating: 4.9,
-    image: img("cricket-match", 1000, 700),
+    image: cricketMatchImg,
     friendsInterested: ["u-arjun", "u-aditi", "u-priya", "u-ananya", "u-mehak"],
     description:
       "The second ODI of the series comes to Delhi. Expect a full house, a buzzing North Stand, and a top-order battle that could decide the series.",
@@ -187,7 +190,7 @@ export const EVENTS = [
     city: "Gurgaon",
     price: 899,
     rating: 4.6,
-    image: img("design-workshop", 1000, 700),
+    image: designWorkshopImg,
     friendsInterested: ["u-mehak"],
     description:
       "A half-day, hands-on session on product design fundamentals — from problem framing to prototyping — led by practicing product designers. Small batch size, laptops required.",
@@ -205,7 +208,7 @@ export const EVENTS = [
     city: "Gurgaon",
     price: 899,
     rating: 4.7,
-    image: img("jazz-evening", 1000, 700),
+    image: jazzEveningImg,
     friendsInterested: ["u-radhika"],
     description:
       "An intimate jazz set featuring a rotating quartet of Delhi NCR's finest session musicians. Table seating, a curated bar menu, and a strict no-talking-during-sets policy.",
